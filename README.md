@@ -12,7 +12,7 @@ Ensure you have Python 3.8 or higher installed on your local machine.
 
 ### Access Credentials
 
-You will need a valid Google Gemini API Key. You can generate one for free by visiting:
+You will need a valid Google Gemini API Key. You can generate one by visiting:
 https://aistudio.google.com/app/apikey
 
 ---
